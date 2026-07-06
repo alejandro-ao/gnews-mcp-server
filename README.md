@@ -1,3 +1,5 @@
+[![MseeP.ai Security Assessment Badge](https://mseep.net/pr/alejandro-ao-gnews-mcp-server-badge.png)](https://mseep.ai/app/alejandro-ao-gnews-mcp-server)
+
 # GNews API MCP Server
 
 A Model Context Protocol (MCP) server that provides access to the [GNews API](https://gnews.io/) for fetching news articles and headlines. This server enables AI applications to search for news, get trending headlines, and access comprehensive news data through a standardized interface.
